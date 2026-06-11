@@ -1,0 +1,8 @@
+/public/uploads/
+/vendor/
+/node_modules/
+
+config/database.php
+
+.DS_Store
+Thumbs.db
